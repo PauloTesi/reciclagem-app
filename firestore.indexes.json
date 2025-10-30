@@ -1,0 +1,12 @@
+{
+    "indexes": [
+      {
+        "collectionGroup": "transacoes",
+        "queryScope": "COLLECTION",
+        "fields": [
+          { "fieldPath": "dataHora", "order": "DESCENDING" },
+          { "fieldPath": "usuarioId", "order": "ASCENDING" }
+        ]
+      }
+    ]
+  }
